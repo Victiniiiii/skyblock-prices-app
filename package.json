@@ -1,0 +1,13 @@
+{
+  "name": "skyblock-prices-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Small desktop app that shows Hypixel Skyblock bazaar and auction house prices.",
+  "scripts": {
+    "start": "neu run",
+    "build": "neu build --release"
+  },
+  "devDependencies": {
+    "@neutralinojs/neu": "^11.8.0"
+  }
+}

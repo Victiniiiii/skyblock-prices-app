@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Skyblock Prices</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div id="last-updated" class="last-updated">Last Updated: N/A</div>
+      <div class="topbar-buttons">
+        <button id="refresh-btn" class="icon-btn" title="Refresh now">&#x21bb; Refresh</button>
+        <button id="settings-btn" class="icon-btn" title="Settings">&#x2699; Settings</button>
+      </div>
+    </header>
+
+    <section id="settings-panel" class="settings-panel hidden">
+      <h2>Settings</h2>
+
+      <div class="setting-group">
+        <div class="setting-group-title">General</div>
+        <div class="setting-group-separator"></div>
+
+        <label class="field">
+          <span>Update interval (minutes, 5-120)</span>
+          <input id="set-interval" type="number" min="5" max="120" step="5" />
+        </label>
+
+        <label class="check">
+          <input id="set-24h" type="checkbox" />
+          <span>Use 24-hour time format</span>
+        </label>
+
+        <label class="field">
+          <span>Item order</span>
+          <select id="set-item-order">
+            <option value="added">Addition date</option>
+            <option value="alphabetical">Alphabetical</option>
+            <option value="mostProfitable">Most profitable</option>
+            <option value="leastProfitable">Least profitable</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="setting-group">
+        <div class="setting-group-title">Price Comparison</div>
+        <div class="setting-group-separator"></div>
+
+        <label class="check">
+          <input id="set-sell-diff" type="checkbox" />
+          <span>Compare border color with buy price</span>
+        </label>
+        <p class="field-hint">Off = compare with the sell price.</p>
+      </div>
+
+      <div class="setting-group">
+        <div class="setting-group-title">Bazaar Items</div>
+        <div class="setting-group-separator"></div>
+
+        <div id="bazaar-list" class="item-list"></div>
+        <button id="add-bazaar-btn" class="ghost-btn add-btn" type="button">+ Add bazaar item</button>
+      </div>
+
+      <div class="setting-group">
+        <div class="setting-group-title">Auction House Items</div>
+        <div class="setting-group-separator"></div>
+
+        <div id="auction-list" class="item-list"></div>
+        <button id="add-auction-btn" class="ghost-btn add-btn" type="button">+ Add auction item</button>
+      </div>
+
+      <div class="settings-actions">
+        <button id="apply-btn" class="primary-btn">Apply</button>
+        <button id="reset-btn" class="ghost-btn">Reset to defaults</button>
+        <button id="close-settings-btn" class="ghost-btn">Close</button>
+      </div>
+    </section>
+
+    <main id="content" class="content"></main>
+
+    <script src="/js/neutralino.js"></script>
+    <script src="/js/main.js"></script>
+  </body>
+</html>
